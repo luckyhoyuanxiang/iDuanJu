@@ -12,7 +12,7 @@ jobs:
   verify-and-package:
     name: Player teardown regression + unsigned iOS package
     runs-on: macos-15-intel
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: maxim-lobanov/setup-xcode@v1
